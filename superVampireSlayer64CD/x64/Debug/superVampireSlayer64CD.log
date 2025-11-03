@@ -1,0 +1,131 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (GameDev_3.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Action.cpp
+  Animation.cpp
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,59): warning C4244: 'argument': conversion from 'float' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,59): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,59): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,59): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,59): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,48): warning C4244: 'argument': conversion from 'float' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,48): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,48): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,48): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(25,48): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(24,68): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(24,68): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(24,68): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(24,68): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(24,68): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,106): warning C4244: 'argument': conversion from 'float' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,106): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,106): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,106): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,106): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,95): warning C4244: 'argument': conversion from 'float' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,95): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,95): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,95): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,95): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,72): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,72): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,72): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,72): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Animation.cpp(41,72): warning C4244:         ]
+  Assets.cpp
+  Entity.cpp
+  EntityManager.cpp
+  GameEngine.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\tgmath.h(33): warning UCRT4000: This header does not conform to the C99 standard. C99 functionality is available when compiling in C11 mode or higher (/std:c11). Functionality equivalent to the type-generic functions provided by tgmath.h is available in <ctgmath> when compiling as C++. If compiling in C++17 mode or higher (/std:c++17), this header will automatically include <ctgmath> instead. You can define _CRT_SILENCE_NONCONFORMING_TGMATH_H to acknowledge that you have received this warning.
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,46): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,46): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,46): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,46): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,46): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,35): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,35): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,35): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,35): warning C4244:             T=int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(117,35): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(140,114): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\GameEngine.cpp(140,95): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  main.cpp
+  Physics.cpp
+  Scene.cpp
+  SceneMenu.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\tgmath.h(33): warning UCRT4000: This header does not conform to the C99 standard. C99 functionality is available when compiling in C11 mode or higher (/std:c11). Functionality equivalent to the type-generic functions provided by tgmath.h is available in <ctgmath> when compiling as C++. If compiling in C++17 mode or higher (/std:c++17), this header will automatically include <ctgmath> instead. You can define _CRT_SILENCE_NONCONFORMING_TGMATH_H to acknowledge that you have received this warning.
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:             T=unsigned int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:         and
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:             T=float
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(103,75): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(116,53): warning C4244: 'argument': conversion from 'size_t' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(116,53): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(116,53): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(116,53): warning C4244:             T=float
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(116,53): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:             T=unsigned int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:         and
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:             T=float
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(114,79): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(126,30): warning C4244: 'argument': conversion from 'size_t' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(126,30): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(126,30): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(126,30): warning C4244:             T=float
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(126,30): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(125,49): warning C4244: 'argument': conversion from 'unsigned int' to 'T', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(125,49): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(125,49): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(125,49): warning C4244:             T=float
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\SceneMenu.cpp(125,49): warning C4244:         ]
+  ScenePlay.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\tgmath.h(33): warning UCRT4000: This header does not conform to the C99 standard. C99 functionality is available when compiling in C11 mode or higher (/std:c11). Functionality equivalent to the type-generic functions provided by tgmath.h is available in <ctgmath> when compiling as C++. If compiling in C++17 mode or higher (/std:c++17), this header will automatically include <ctgmath> instead. You can define _CRT_SILENCE_NONCONFORMING_TGMATH_H to acknowledge that you have received this warning.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\optional(11): warning STL4038: The contents of <optional> are available only with C++17 or later.
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(41,11): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(42,11): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(44,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(44,21): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,89): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,89): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,89): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,89): warning C4244:             T=unsigned int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,89): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,54): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,54): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,54): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,54): warning C4244:             T=unsigned int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(353,54): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,84): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,84): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,84): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,84): warning C4244:             T=unsigned int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,84): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,50): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,50): warning C4244:         with
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,50): warning C4244:         [
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,50): warning C4244:             T=unsigned int
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(459,50): warning C4244:         ]
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(523,56): warning C4244: 'argument': conversion from 'size_t' to 'float', possible loss of data
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Entity.h(50,46): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'ScenePlay.cpp')
+      C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\Entity.h(50,46):
+      the template instantiation context (the oldest one first) is
+          C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\ScenePlay.cpp(293,33):
+          see reference to function template instantiation 'T &Entity::addComponents<CompLifeSpan,int,size_t>(int &&,size_t &&)' being compiled
+          with
+          [
+              T=CompLifeSpan
+          ]
+  
+  VectorPP.cpp
+C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\superVampireSlayer64CD\VectorPP.cpp(78,14): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  superVampireSlayer64CD.vcxproj -> C:\Users\DANDANDAN\source\repos\superVampireSlayer64CD\x64\Debug\superVampireSlayer64CD.exe

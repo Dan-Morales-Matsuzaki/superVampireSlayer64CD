@@ -1,0 +1,58 @@
+Font        Numbers           Assets/Fonts/Numbers.ttf					
+Font        Audiowide         Assets/Fonts/Audiowide-Regular.ttf					
+Font        Tech              Assets/Fonts/Tech.ttf					
+
+
+Texture   TexTileMud   		Assets/Images/Tiles01/Brick_mud_64.png			
+Texture   TexTileGrass   	Assets/Images/Tiles01/Brick_grass_64.png				
+
+//Type	Name	Texture	X	Y	Num of frames
+
+// Animation	Name	Texture	Total Frames	Speed (in frames)	Loop (boolean)
+Animation	TileMud	TexTileMud	1	1	1
+Animation	TileGrass	TexTileGrass	1	1	1
+
+// Animation	Name	Texture	Total Frames	Speed (in frames)	Loop (boolean)
+Texture	TexGrassCenter	Assets/Images/Tiles01/grassCenter.png			
+Texture	TexGrassLeft	Assets/Images/Tiles01/grassLeft.png			
+Texture	TexGrassMid	Assets/Images/Tiles01/grassMid.png			
+Texture	TexGrassRight	Assets/Images/Tiles01/grassRight.png			
+Animation	TileGrassCenter	TexGrassCenter	1	1	1
+Animation	TileGrassLeft	TexGrassLeft	1	1	1
+Animation	TileGrassMid	TexGrassMid	1	1	1
+Animation	TileGrassRight	TexGrassRight	1	1	1
+Texture	TexCloud1	Assets/Images/Tiles01/cloud1.png			
+Texture	TexCloud2	Assets/Images/Tiles01/cloud2.png			
+Texture	TexCloud3	Assets/Images/Tiles01/cloud3.png			
+Animation	Cloud1	TexCloud1	1	1	1
+Animation	Cloud2	TexCloud2	1	1	1
+Animation	Cloud3	TexCloud3	1	1	1
+Texture	TexDec5	Assets/Images/Tiles01/dec5.png			
+Animation	Dec5	TexDec5	1	1	1
+Texture	TexDec6	Assets/Images/Tiles01/dec6.png			
+Animation	Dec6	TexDec6	1	1	1
+Texture	TexBoxCoin	Assets/Images/Tiles01/boxCoin.png			
+Animation	BoxCoin	TexBoxCoin	1	1	1
+Texture	TexBox	Assets/Images/Tiles01/box.png			
+Animation	Box	TexBox	1	1	1
+Texture	TexExplosion	Assets/Images/Animations/explosion_96.png			
+Animation	Explosion	TexExplosion	8	5	0
+Texture	TexBoxTreasure	Assets/Images/Animations/boxAnimation.png			
+Animation	BoxTreasure	TexBoxTreasure	4	15	1
+Texture	TexCoinSpin	Assets/Images/animations/coinspin.png			
+Animation	CoinSpin	TexCoinSpin	6	10	0
+
+
+// Animation	Name	Texture	Total Frames	Speed (in frames)	Loop (boolean)
+Texture	TexElfIdle	Assets/Images/Elf/Elf_Idle.png
+Texture	TexElfJump	Assets/Images/Elf/Elf_Jump.png
+Texture	TexElfRun	Assets/Images/Elf/Elf_Run.png
+Texture	TexElfFire	Assets/Images/Elf/Elf_Attack.png
+Texture	TexElfBullet	Assets/Images/Elf/Elf_Bullet.png
+
+// Animation	Name	Texture	Total Frames	Speed (in frames)	Loop (boolean)
+Animation	ElfStand	TexElfIdle	1	8	1
+Animation	ElfRun	TexElfRun	4	5	1
+Animation	ElfJump	TexElfJump	1	8	1
+Animation	ElfFire	TexElfFire	1	8	1
+Animation	ElfBullet	TexElfBullet	1	1	1

@@ -1,0 +1,278 @@
+Player 1 8 50 80 8 15 128 0.5 Bullet
+Tile TileGrassMid 0 3
+Tile TileGrassMid 1 3
+Tile TileGrassMid 2 3
+Tile TileGrassRight 3 3
+
+
+Tile TileGrassLeft 13 1
+Tile TileGrassRight 14 1
+Tile BoxTreasure 14 4
+
+
+Dec Cloud1 4 10
+Dec Cloud2 10 9
+Dec Cloud3 17 10
+Dec Cloud1 23 11
+Dec Cloud2 28 9
+Dec Cloud3 35 10
+Dec Cloud1 42 9
+Dec Cloud3 48 11
+Dec Cloud1 104 10
+Dec Cloud2 110 9
+Dec Cloud3 117 10
+Dec Cloud1 94 10
+Dec Cloud2 90 9
+Dec Cloud3 99 8
+Dec Cloud1 84 10
+Dec Cloud2 80 9
+Dec Cloud3 78 8
+
+Tile TileGrassLeft 6 5
+Tile TileGrassMid 7 5
+Tile TileGrassMid 8 5
+Tile TileGrassRight 9 5
+
+Tile TileGrassLeft 12 7
+Tile TileGrassMid 13 7
+Tile TileGrassMid 14 7
+Tile TileGrassRight 15 7
+
+Tile TileGrassLeft 18 3
+Tile TileGrassMid 19 3
+Tile TileGrassMid 20 3
+Tile TileGrassRight 21 3
+
+Tile TileGrassLeft 25 5
+Tile TileGrassMid 26 5
+Tile TileGrassMid 27 5
+Tile TileGrassRight 28 5
+
+Tile TileGrassLeft 31 2
+Tile TileGrassMid 32 2
+Tile TileGrassCenter 33 2
+Tile TileGrassRight 34 2
+
+Tile Box 33 3
+Tile Box 33 4
+
+Tile TileGrassLeft 38 6
+Tile TileGrassMid 39 6
+Tile TileGrassMid 40 6
+Tile TileGrassRight 41 6
+Tile BoxTreasure 39 9
+Tile BoxTreasure 40 9
+
+Tile TileGrassLeft 45 1
+Tile TileGrassCenter 46 1
+Tile TileGrassCenter 47 1
+Tile TileGrassRight 48 1
+Tile Box 46 2
+Tile Box 47 2
+
+//Boxes 
+
+Tile Box 51 0
+Tile Box 52 0
+Tile Box 53 0
+Tile Box 54 0
+Tile Box 55 0
+Tile Box 56 0
+Tile Box 57 0
+Tile Box 58 0
+Tile Box 59 0
+Tile Box 60 0
+Tile Box 61 0
+
+Tile Box 51 1
+Tile Box 52 1
+Tile Box 53 1
+Tile Box 54 1
+Tile Box 55 1
+Tile Box 56 1
+Tile Box 57 1
+Tile Box 58 1
+Tile Box 59 1
+Tile Box 60 1
+Tile Box 61 1
+
+Tile Box 51 2
+Tile Box 52 2
+Tile Box 53 2
+Tile Box 54 2
+Tile Box 55 2
+Tile Box 56 2
+Tile Box 57 2
+Tile Box 58 2
+Tile Box 59 2
+Tile Box 60 2
+Tile Box 61 2
+
+Tile Box 51 3
+Tile Box 52 3
+Tile Box 53 3
+Tile Box 54 3
+Tile Box 55 3
+Tile Box 56 3
+Tile Box 57 3
+Tile Box 58 3
+Tile Box 59 3
+Tile Box 60 3
+Tile Box 61 3
+
+Tile TileGrassCenter 51 4
+Tile Box 52 4
+Tile Box 53 4
+Tile Box 54 4
+Tile Box 55 4
+Tile Box 56 4
+Tile Box 57 4
+Tile Box 58 4
+Tile Box 59 4
+Tile Box 60 4
+Tile Box 61 4
+
+Tile TileGrassCenter 51 5
+Tile Box 52 5
+Tile Box 53 5
+Tile Box 54 5
+Tile Box 55 5
+Tile Box 56 5
+Tile Box 57 5
+Tile Box 58 5
+Tile Box 59 5
+Tile Box 60 5
+Tile Box 61 5
+
+Tile TileGrassCenter 51 6
+Tile Box 52 6
+Tile Box 53 6
+Tile Box 54 6
+Tile Box 55 6
+Tile Box 56 6
+Tile Box 57 6
+Tile Box 58 6
+Tile Box 59 6
+Tile Box 60 6
+Tile Box 61 6
+
+Tile TileGrassCenter 51 7
+Tile Box 52 7
+Tile Box 53 7
+Tile Box 54 7
+Tile Box 55 7
+Tile Box 56 7
+Tile Box 57 7
+Tile Box 58 7
+Tile Box 59 7
+Tile Box 60 7
+Tile Box 61 7
+
+Tile TileGrassCenter 51 8
+Tile Box 52 8
+Tile Box 53 8
+Tile Box 54 8
+Tile Box 55 8
+Tile Box 56 8
+Tile Box 57 8
+Tile Box 58 8
+Tile Box 59 8
+Tile Box 60 8
+Tile Box 61 8
+
+Tile TileGrassCenter 51 9
+Tile Box 52 9
+Tile Box 53 9
+Tile Box 54 9
+Tile Box 55 9
+Tile Box 56 9
+Tile Box 57 9
+Tile Box 58 9
+Tile Box 59 9
+Tile Box 60 9
+Tile Box 61 9
+
+Tile TileGrassCenter 51 10
+Tile Box 52 10
+Tile Box 53 10
+Tile Box 54 10
+Tile Box 55 10
+Tile Box 56 10
+Tile Box 57 10
+Tile Box 58 10
+Tile Box 59 10
+Tile Box 60 10
+Tile Box 61 10
+
+
+Tile TileGrassCenter 51 11
+Tile Box 52 11
+Tile Box 53 11
+Tile Box 54 11
+Tile Box 55 11
+Tile Box 56 11
+Tile Box 57 11
+Tile Box 58 11
+Tile Box 59 11
+Tile Box 60 11
+Tile Box 61 11
+
+Tile TileGrassCenter 51 12
+Tile Box 52 12
+Tile Box 53 12
+Tile Box 54 12
+Tile Box 55 12
+Tile Box 56 12
+Tile Box 57 12
+Tile Box 58 12
+Tile Box 59 12
+Tile Box 60 12
+Tile Box 61 12
+
+Tile TileGrassLeft 64 10
+Tile TileGrassCenter 64 9
+Tile TileGrassCenter 64 8
+Tile TileGrassCenter 64 7
+Tile TileGrassCenter 64 6
+Tile TileGrassCenter 64 5
+Tile TileGrassCenter 64 4
+Tile TileGrassCenter 64 3
+Tile TileGrassCenter 64 2
+Tile TileGrassCenter 64 1
+Tile TileGrassCenter 64 0
+
+Tile TileGrassLeft 74 7
+Tile TileGrassMid 75 7
+Tile TileGrassRight 76 7
+
+Tile TileGrassLeft 86 5
+
+Tile TileGrassMid 88 5
+Tile TileGrassMid 89 5
+Tile TileGrassMid 90 5
+Tile TileGrassMid 91 5
+Tile TileGrassMid 92 5
+Tile TileGrassMid 93 5
+Tile TileGrassMid 94 5
+Tile TileGrassMid 95 5
+Tile TileGrassMid 96 5
+Tile TileGrassMid 97 5
+Tile TileGrassMid 98 5
+Tile TileGrassMid 99 5
+Tile TileGrassMid 100 5
+
+Tile TileGrassCenter 100 4
+Tile TileGrassCenter 100 3
+Tile TileGrassCenter 100 2
+Tile TileGrassCenter 100 1
+Tile TileGrassMid 101 1
+Tile TileGrassMid 103 5
+Tile TileGrassCenter 103 4
+Tile TileGrassMid 104 4
+Tile TileGrassRight 105 4
+Tile TileGrassMid 102 1
+Tile TileGrassMid 103 1
+Tile TileGrassMid 104 1
+Tile TileGrassRight 105 1
+
+
